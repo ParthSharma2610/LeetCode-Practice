@@ -15,6 +15,7 @@ A collection of LeetCode questions
 | [0628-maximum-product-of-three-numbers](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [0835-image-overlap](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0877-stone-game) |
+| [1202-smallest-string-with-swaps](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1260-shift-2d-grid) |
 | [1267-count-servers-that-communicate](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -164,6 +166,7 @@ A collection of LeetCode questions
 | [0200-number-of-islands](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [2685-count-the-number-of-complete-components](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/2685-count-the-number-of-complete-components) |
@@ -174,6 +177,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0200-number-of-islands) |
+| [1202-smallest-string-with-swaps](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/2076-process-restricted-friend-requests) |
@@ -191,6 +195,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1357-apply-discount-every-n-orders) |
 | [1386-cinema-seat-allocation](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1386-cinema-seat-allocation) |
@@ -224,6 +229,7 @@ A collection of LeetCode questions
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/0628-maximum-product-of-three-numbers) |
 | [1096-brace-expansion-ii](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -373,6 +379,7 @@ A collection of LeetCode questions
 | [1096-brace-expansion-ii](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ParthSharma2610/LeetCode-Practice/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
